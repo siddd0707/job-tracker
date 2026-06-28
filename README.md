@@ -30,7 +30,7 @@ Node.js (v14 or above)
 Installation
 
 # 1. Clone the repository
-git clone https://github.com/your-username/jobtracker.git
+git clone https://github.com/siddd0707/jobtracker.git
 cd jobtracker
 
 # 2. Install dependencies
